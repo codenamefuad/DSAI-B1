@@ -1,0 +1,26 @@
+Student_ID,Study_Hours_Per_Day,Attendance_Percent,Assignment_Score,Exam_Score,Favorite_Subject,Study_Method
+1,2.0,75.0,68.0,65,Mathematics,Self Study
+2,3.5,90.0,82.0,80,Science,Group Study
+3,1.0,60.0,55.0,52,English,Self Study
+4,4.0,95.0,88.0,91,Mathematics,Online Videos
+5,2.5,80.0,72.0,70,Science,Self Study
+6,5.0,98.0,94.0,96,Mathematics,Group Study
+7,1.5,,60.0,58,English,Online Videos
+8,3.0,85.0,78.0,76,Science,Group Study
+9,2.0,70.0,66.0,62,Mathematics,Self Study
+10,4.5,92.0,90.0,89,Science,Online Videos
+11,1.0,55.0,50.0,48,English,Self Study
+12,3.5,88.0,84.0,83,Mathematics,Group Study
+13,2.5,78.0,73.0,71,Science,Self Study
+14,4.0,94.0,87.0,90,Mathematics,Online Videos
+15,1.5,62.0,,55,English,Group Study
+16,3.0,82.0,76.0,75,Science,Self Study
+17,5.5,99.0,96.0,98,Mathematics,Online Videos
+18,2.0,72.0,67.0,64,English,Group Study
+19,4.5,96.0,91.0,93,Science,Online Videos
+20,3.0,84.0,79.0,78,Mathematics,Self Study
+21,2.5,76.0,71.0,69,Science,Group Study
+22,1.5,64.0,59.0,57,English,Self Study
+23,4.0,91.0,86.0,88,Mathematics,Online Videos
+24,3.5,89.0,83.0,85,Science,Group Study
+4,4.0,95.0,88.0,91,Mathematics,Online Videos
